@@ -1,0 +1,45 @@
+:root {
+  /* 项目主题色 */
+  --app-primary: #1677ff;
+  --app-primary-hover: #4096ff;
+  --app-primary-active: #0958d9;
+
+  /* Element Plus 主色链（与 #1677ff 对齐，保证组件主题一致） */
+  --el-color-primary: #1677ff;
+  --el-color-primary-rgb: 22, 119, 255;
+  --el-color-primary-light-3: #53a8ff;
+  --el-color-primary-light-5: #79bbff;
+  --el-color-primary-light-7: #a0cfff;
+  --el-color-primary-light-8: #b3d8ff;
+  --el-color-primary-light-9: #d9ecff;
+  --el-color-primary-dark-2: #0958d9;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+}
+
+#app {
+  height: 100%;
+}
+
+/* 主按钮与主题色一致 */
+.el-button--primary {
+  --el-button-bg-color: var(--app-primary);
+  --el-button-border-color: var(--app-primary);
+  --el-button-hover-bg-color: var(--app-primary-hover);
+  --el-button-hover-border-color: var(--app-primary-hover);
+  --el-button-active-bg-color: var(--app-primary-active);
+  --el-button-active-border-color: var(--app-primary-active);
+}
+.el-menu{
+  border-right: 0px;
+}
